@@ -61,6 +61,6 @@ flutter run
 ```git hub
 Preencha os campos
 Clique em Simular
-Veja o resultado do investimento
+Veja o resultado do financiamento
 ```
 
