@@ -12,6 +12,9 @@ A interface é simples e intuitiva, contendo campos para inserção de dados ess
 - Ao preencher os dados, o usuário pode clicar no botão "Calcular" para visualizar o resultado do financiamento.
 - Há também um botão "Sair", que permite encerrar a aplicação ou retornar à tela anterior.
 
+## FIGMA
+- > Link: https://www.figma.com/proto/K3agPSqhj93V8e7Cj8j2ju/Financiamento?node-id=1-379&p=f&t=9gzxJM1DHwIOE9yD-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A379
+
 # Print das Telas 
 
 ![financiamento](./assets/print01.png)
