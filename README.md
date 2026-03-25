@@ -14,8 +14,8 @@ A interface é simples e intuitiva, contendo campos para inserção de dados ess
 
 # Print das Telas 
 
-![financiamento](./assets/print.png)
-![financiamento](./assets/print2.png)
+![financiamento](./assets/print01.png)
+![financiamento](./assets/print02.png)
 
 ## Tecnologias 
 - > Dart – linguagem principal do projeto
